@@ -25,9 +25,9 @@ It represents the first iteration of the process map, created in May 2026.
     - Do we have enough confidence to build and publish this directly on our website? —> Proceed to Build track
     - Are we lacking confidence / do we need community input? —> Divert to Prototype Track.
 
-### Trial and Stable components journeys 
+### Trial and Stable Components Journeys 
 
-#### Stable Components Journey
+#### Stable components journey
 <img width="5851" height="2242" alt="Screenshot showing Phase 2A starting from build to maintain/retire" src="https://github.com/user-attachments/assets/23d561b5-c285-450e-b8d9-5e2010f93f63" />
 
 
