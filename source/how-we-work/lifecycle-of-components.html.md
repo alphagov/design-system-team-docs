@@ -38,7 +38,7 @@ It represents the first iteration of the process map, created in May 2026.
  
 
 1. Prototype: We build a prototype of the concept to test assumptions.
-2. Publish as "Experimental": The prototype is released to the wild as an early access/experimental feature to gather real-world data.
+2. Publish as "Trial": The prototype is released to the wild as an early access/experimental feature to gather real-world data.
 3. Re-Score Stage: We reassess our confidence score based on community feedback. 
  - High Confidence: The feature successfully works —-> Divert back to the build track 
  - Quality Control to build/publish formally.
